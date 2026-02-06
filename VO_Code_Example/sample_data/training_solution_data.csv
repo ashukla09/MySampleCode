@@ -1,0 +1,31 @@
+qid,cve,vulnerability_category,asset_type,os_platform,past_fix_type,time_to_fix_avg,cvss_base_score,solution_type
+QID-12345,CVE-2023-12345,Remote Code Execution,VM,Linux Ubuntu 22.04,patch,24.5,9.8,patch
+QID-67890,CVE-2023-67890,SQL Injection,DB,Windows Server 2019,config_change,48.0,7.5,config_change
+QID-11111,CVE-2024-11111,Cross-Site Scripting,app,Linux CentOS 7,patch,72.0,5.3,patch
+QID-22222,CVE-2024-22222,Remote Code Execution,container,Container Linux,upgrade,96.0,9.1,upgrade
+QID-33333,CVE-2023-33333,Privilege Escalation,VM,Linux Ubuntu 22.04,patch,36.0,8.1,patch
+QID-44444,,Information Disclosure,VM,Windows Server 2022,config_change,120.0,6.5,config_change
+QID-55555,CVE-2024-55555,Remote Code Execution,app,Linux Debian 11,patch,18.0,10.0,patch
+QID-66666,CVE-2023-66666,Information Disclosure,DB,Windows Server 2019,config_change,84.0,5.9,config_change
+QID-77777,CVE-2023-77777,Denial of Service,VM,Linux RHEL 8,compensating_control,168.0,7.2,compensating_control
+QID-88888,CVE-2024-88888,Buffer Overflow,app,Linux Ubuntu 20.04,upgrade,144.0,8.5,upgrade
+QID-99999,CVE-2023-99999,Path Traversal,VM,Windows Server 2019,patch,30.0,6.8,patch
+QID-10101,CVE-2024-10101,Command Injection,container,Container Linux,upgrade,108.0,9.5,upgrade
+QID-20202,CVE-2023-20202,Authentication Bypass,DB,Windows Server 2022,config_change,60.0,7.8,config_change
+QID-30303,CVE-2024-30303,Cross-Site Request Forgery,app,Linux CentOS 8,config_change,90.0,5.5,config_change
+QID-40404,CVE-2023-40404,Remote Code Execution,VM,Linux Ubuntu 22.04,patch,42.0,9.2,patch
+QID-50505,CVE-2024-50505,Privilege Escalation,container,Container Linux,upgrade,132.0,8.8,upgrade
+QID-60606,CVE-2023-60606,Information Disclosure,DB,Windows Server 2019,config_change,96.0,6.2,config_change
+QID-70707,CVE-2024-70707,SQL Injection,app,Linux Debian 11,patch,54.0,7.0,patch
+QID-80808,CVE-2023-80808,Cross-Site Scripting,VM,Linux RHEL 8,config_change,78.0,5.1,config_change
+QID-90909,CVE-2024-90909,Remote Code Execution,VM,Linux Ubuntu 22.04,patch,36.0,9.6,patch
+QID-11011,CVE-2023-11011,Denial of Service,app,Linux CentOS 7,compensating_control,180.0,6.4,compensating_control
+QID-22022,CVE-2024-22022,Buffer Overflow,container,Container Linux,upgrade,120.0,8.6,upgrade
+QID-33033,CVE-2023-33033,Path Traversal,DB,Windows Server 2022,patch,48.0,5.7,patch
+QID-44044,CVE-2024-44044,Command Injection,VM,Linux Ubuntu 20.04,upgrade,102.0,9.3,upgrade
+QID-55055,CVE-2023-55055,Authentication Bypass,app,Linux Debian 11,config_change,66.0,7.4,config_change
+QID-66066,CVE-2024-66066,Cross-Site Request Forgery,VM,Linux RHEL 8,config_change,84.0,6.1,config_change
+QID-77077,CVE-2023-77077,Remote Code Execution,container,Container Linux,upgrade,114.0,8.3,upgrade
+QID-88088,CVE-2024-88088,Privilege Escalation,DB,Windows Server 2019,patch,40.0,7.2,patch
+QID-99099,CVE-2023-99099,Information Disclosure,app,Linux CentOS 8,config_change,72.0,5.3,config_change
+QID-11100,CVE-2024-11100,SQL Injection,VM,Linux Ubuntu 22.04,patch,30.0,8.5,patch
